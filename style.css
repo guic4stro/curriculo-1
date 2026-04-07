@@ -1,16 +1,16 @@
 /* google fonte */
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
 
-:root {
-    --cor-principal: #4c41df;
-    --cor-verde: #68baa6;
-    --cor-clara: #68baa6;
-    --cor-musgo: #4e8074;
-    --cor-preto: #000000;
-    --cor-branco: #ffffff;
+:root{
+   --cor-pricipal: #202793;
+  --cor-cinza: #aea9bb;
+  --cor-vermelho: #850000; 
+  --cor-verdeescuro: #006952;
+  --cor-preto:  #000000;
+  --cor-branco: #ffffff;
 }
-body {
-    font-family: 'Montserrat', sans-serif;
+body{
+    font-family: 'Google Sans', sans-serif;
 }
 #body {
     background-color: var(--cor-principal);
@@ -23,7 +23,7 @@ p {
 }
 .lead {
     font-weight: 700;
-    color: var(--cor-branco);
+     color: var(--cor-branco)
 }
 .titulo_habilidades {
     font-size: 25px;
@@ -35,18 +35,16 @@ p {
 }
 #ancora {
     text-decoration: none;
-    color: var(--cor-branco);
-    font-size: 20px;
-    transition: color 0.3s ease;
+    cursor: pointer;
+    text-decoration: underline;
 }
 #ancora:hover {
-    color: var(--cor-clara);
+    color: var(--cor-vermelho);
     cursor: pointer;
     text-decoration: underline;
 }
 .habilidades:hover .badge {
-    background-color: var(--cor-branco) !important;
-    color: var(--cor-preto);
-    transform: scale(1.15);
+    background-color: var(--cor-cinza) !important;
+    transform: scale(1.05);
     transition: 0.3s;
 }
